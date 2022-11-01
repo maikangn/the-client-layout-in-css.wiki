@@ -1,10 +1,14 @@
 # 1. Analyse
 
+Allereerst heb ik de opdracht goed bestudeerd en doorgelezen en alle HTML/CSS bestanden doorgenomen om de structuur te zien. Ik heb ervoor gekozen om alleen aan de basic layouts te werken, omdat ik de grids echt goed onder de knie wil krijgen en daarna kan ik later eventueel aan de slag met de advanced layouts.
+
 # 2. Ontwerpen
+
+Voor alle 8 basic layouts heb ik een schets gemaakt zodat ik een beter beeld heb hoe ik de grids ga indelen voordat ik begin met het coderen. 
 
 # 3. Bouwen
 
-Ik heb voor alle layouts de ``grid-area`` gebruikt voor de header, nav, main en footer zodat het gerefereerd kan worden door de ``grid-template-areas`` property. Ik heb de header als _header_ genoemd en de nav als _nav_ etc. ter verduidelijking.
+Ik heb voor alle layouts de ``grid-area`` gebruikt voor de header, nav, main en footer zodat het gerefereerd kan worden door de ``grid-template-areas`` property. Voor de grid verdeling heb ik de header als _header_ genoemd (bijv. ``grid-area: header;``) en de nav als _nav_ etc. ter verduidelijking.
 
 Het aantal kolommen heb ik aangegeven met ``grid-template-columns`` en het aantal rijen met ``grid-template-rows`` en daarbij alleen maar gebruikt gemaakt van fractions ``fr`` om de grootte van de grids te definiëren. Met ``grid-template-areas`` heb ik de grids stuk voor stuk opgesteld. Daarnaast heb ik ook gebruik gemaakt van ``grid-gap`` om ruimte te creëren tussen alle de grids.
 
