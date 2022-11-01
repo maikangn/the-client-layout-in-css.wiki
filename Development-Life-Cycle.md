@@ -6,7 +6,7 @@
 
 ### Basic Layout 1
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html
 <BR>
 
 ```css
@@ -43,7 +43,7 @@ Link:
 
 ### Basic Layout 2
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html
 <BR>
 
 ```CSS
@@ -80,7 +80,7 @@ Link:
 
 ### Basic Layout 3
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-3.html
 <BR>
 
 ```CSS
@@ -117,7 +117,7 @@ Link:
 
 ### Basic Layout 4
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-4.html
 <BR>
 
 ```CSS
@@ -153,7 +153,7 @@ Link:
 
 ### Basic Layout 5
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-5.html
 <BR>
 
 ```css
@@ -190,7 +190,7 @@ Link:
 
 ### Basic Layout 6
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html
 <BR>
 
 ```css
@@ -226,7 +226,7 @@ Link:
 
 ### Basic Layout 7
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-7.html
 <BR>
 
 ```css
@@ -263,7 +263,7 @@ Link:
 
 ### Basic Layout 8
 
-Link:
+Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-8.html
 <BR>
 
 ```css
