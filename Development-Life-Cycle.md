@@ -193,15 +193,109 @@ Link:
 Link:
 <BR>
 
+```css
+      body{
+        display: grid;
+        grid-gap: 20px;
+        grid-template-columns: 1fr 3fr 1fr;
+        grid-template-rows: 1fr 4fr;
+        grid-template-areas: 
+         "header header footer" 
+         "nav main footer";
+         padding: 1em;
+         margin: 0 auto;
+         max-width: 40em;
+      }
+
+      header{
+        grid-area: header;
+      }
+
+      nav {
+        grid-area: nav;
+      }
+
+      main {
+        grid-area: main;
+      }
+
+      footer {
+        grid-area: footer;
+      }
+```
+
 ### Basic Layout 7
 
 Link:
 <BR>
 
+```css
+      body{
+        display: grid;
+        grid-gap: 20px;
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 1fr 4fr 0.7fr;
+        grid-template-areas: 
+         "nav header" 
+         "nav main"
+         "nav footer";
+         padding: 1em;
+         margin: 0 auto;
+         max-width: 40em;
+      }
+
+      header{
+        grid-area: header;
+      }
+
+      nav {
+        grid-area: nav;
+      }
+
+      main {
+        grid-area: main;
+      }
+
+      footer {
+        grid-area: footer;
+      }
+```
+
 ### Basic Layout 8
 
 Link:
 <BR>
+
+```css
+      body{
+        display: grid;
+        grid-gap: 20px;
+        grid-template-columns: 1fr 0.9fr 1fr;
+        grid-template-rows: 1fr 4fr;
+        grid-template-areas: 
+         "header header header" 
+         "nav main footer";
+         padding: 1em;
+         margin: 0 auto;
+         max-width: 40em;
+      }
+
+      header{
+        grid-area: header;
+      }
+
+      nav {
+        grid-area: nav;
+      }
+
+      main {
+        grid-area: main;
+      }
+
+      footer {
+        grid-area: footer;
+      }
+```
 
 # 4. Integreren
 
