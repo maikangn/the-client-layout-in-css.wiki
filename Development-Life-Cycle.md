@@ -83,10 +83,73 @@ Link:
 Link:
 <BR>
 
+```CSS
+      body{
+        display: grid;
+        grid-gap: 20px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 5fr 1fr 1fr;
+        grid-template-areas: 
+         "main main" 
+         "footer footer"
+         "header nav";
+         padding: 1em;
+         margin: 0 auto;
+         max-width: 40em;
+      }
+
+      header{
+        grid-area: header;
+      }
+
+      nav {
+        grid-area: nav;
+      }
+
+      main {
+        grid-area: main;
+      }
+
+      footer {
+        grid-area: footer;
+      }
+```
+
 ### Basic Layout 4
 
 Link:
 <BR>
+
+```CSS
+      body{
+        display: grid;
+        grid-gap: 20px;
+        grid-template-columns: 3fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        grid-template-areas: 
+         "main header" 
+         "footer nav";
+         padding: 1em;
+         margin: 0 auto;
+         max-width: 40em;
+      }
+
+      header{
+        grid-area: header;
+      }
+
+      nav {
+        grid-area: nav;
+      }
+
+      main {
+        grid-area: main;
+      }
+
+      footer {
+        grid-area: footer;
+      }
+```
 
 ### Basic Layout 5
 
