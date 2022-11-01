@@ -4,6 +4,12 @@
 
 # 3. Bouwen
 
+Ik heb voor alle layouts de ``grid-area`` gebruikt voor de header, nav, main en footer zodat het gerefereerd kan worden door de ``grid-template-areas`` property. Ik heb de header als _header_ genoemd en de nav als _nav_ etc. ter verduidelijking.
+
+Het aantal kolommen heb ik aangegeven met ``grid-template-columns`` en het aantal rijen met ``grid-template-rows`` en daarbij alleen maar gebruikt gemaakt van fractions ``fr`` om de grootte van de grids te definiëren. Met ``grid-template-areas`` heb ik de grids stuk voor stuk opgesteld. Daarnaast heb ik ook gebruik gemaakt van ``grid-gap`` om ruimte te creëren tussen alle de grids.
+
+Op het begin had ik wel moeite met de opdracht omdat ik de les over grids helaas had gemist, maar na wat zelfstudie met behulp van de [Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) van CSS Tricks en deze [YouTube tutorial](https://www.youtube.com/watch?v=N731aTpo8TI) over de ``fr`` unit is het mij alsnog gelukt. Nadat ik de eerste layout had gemaakt begon ik het snel onder de knie te krijgen. Ik vond het namelijk verwarrend wat precies een kolom of rij was, want dat haalde ik steeds door elkaar. Uiteindelijk vond ik dit wel een hele interessante opdracht om zo een introductie te krijgen over grids.
+
 ### Basic Layout 1
 
 Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html
@@ -41,6 +47,8 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
       }
 ```
 
+<BR>
+
 ### Basic Layout 2
 
 Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html
@@ -77,6 +85,7 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
         grid-area: footer;
       }
 ```
+<BR>
 
 ### Basic Layout 3
 
@@ -115,6 +124,8 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
       }
 ```
 
+<BR>
+
 ### Basic Layout 4
 
 Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-4.html
@@ -150,6 +161,8 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
         grid-area: footer;
       }
 ```
+
+<BR>
 
 ### Basic Layout 5
 
@@ -188,6 +201,8 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
       }
 ```
 
+<BR>
+
 ### Basic Layout 6
 
 Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html
@@ -223,6 +238,8 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
         grid-area: footer;
       }
 ```
+
+<BR>
 
 ### Basic Layout 7
 
@@ -260,6 +277,8 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
         grid-area: footer;
       }
 ```
+
+<BR>
 
 ### Basic Layout 8
 
