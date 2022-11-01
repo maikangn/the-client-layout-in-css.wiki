@@ -322,4 +322,7 @@ Link: https://maikangn.github.io/the-client-layout-in-css/src/basic/basic-layout
 
 # 4. Integreren
 
+Voor elke aanpassing aan mijn code heb ik GitHub Desktop gebruikt door het te committen en pushen. Daarnaast heb ik de layouts ook online gezet met een live-url met behulp van GitHub Pages.
+
 # 5. Testen
+Ik heb lokaal getest op de browser of ik mijn layout goed heb gemaakt. Ik wist alleen niet of het precies de bedoeling was om de hele grids fullscreen te maken want zo leek het heel gestretched op mijn scherm, dus daarom had ik gebruik gemaakt van ``max-width: 40em;``. Anders kon het ook weggelaten worden. Voor de rest werkt alles zoals verwacht.
