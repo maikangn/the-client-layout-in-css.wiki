@@ -4,7 +4,8 @@ Allereerst heb ik de opdracht goed bestudeerd en doorgelezen en alle HTML/CSS be
 
 # 2. Ontwerpen
 
-Voor alle 8 basic layouts heb ik een schets gemaakt zodat ik een beter beeld heb hoe ik de grids ga indelen voordat ik begin met het coderen. 
+Voor alle 8 basic layouts heb ik een schets gemaakt zodat ik een beter beeld heb hoe ik de grids ga indelen voordat ik begin met het coderen. Met de grijze strepen heb ik aangegeven wat een kolom en/of rij is. <BR><BR>
+![Design Sketches-17](https://user-images.githubusercontent.com/112856292/199348292-e2e79307-f176-44df-8b8c-d9d40b20cfb4.jpg)
 
 # 3. Bouwen
 
